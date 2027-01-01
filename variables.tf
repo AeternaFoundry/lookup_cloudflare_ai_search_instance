@@ -9,6 +9,7 @@ EOT
   type = map(object({
     account_id = optional(string)
     filter = optional(object({
+      hostname           = optional(string)
       namespace          = optional(string)
       order_by           = optional(string)
       order_by_direction = optional(string)
